@@ -23,7 +23,9 @@ xArm6 manipulator in simulation.
 - **Next:** Week 2 — pick-and-place with the xArm6 and the stability
   evaluation algorithm.
 
-<img src="figs/week1_update.png" alt="Current status of the project in Gazebo" width="600">  
+<img src="figs/week1_update.png" alt="Current status of the project in Gazebo" width="700"> 
+
+Current status of the project in Gazebo *(robot doesn't move)*
 
 ## Repository Structure
 
@@ -48,10 +50,10 @@ Jenga-Robot/
 ├── analysis/ # metrics and plots
 ├── tests/ # unit tests
 ├── docs/ # setup and workflow notes
+├── figs/ # figures for report
 ├── README.md
 └── .gitignore
 ```
-
 
 ## Requirements
 

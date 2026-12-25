@@ -1,15 +1,14 @@
 # Stability-Aware Robotic Block Stacking: Evaluating Placement Strategies for Reliable Tower Construction
 
-
-A Robotics Fundamentals seminar project by Kanita Tafro (github.com/kanitafro).
+**Contributor**: Kanita Tafro  
+**Course**: Robotics Fundamentals
 
 The project investigates whether a stability-aware block placement strategy
 improves the success rate of autonomous Jenga-style tower construction
 compared with conventional predefined placement positions, using the
 xArm6 manipulator in simulation.
 
-## Research questions
-
+**Research questions:**
 - **RQ1:** Does stability-aware placement improve the success rate of robotic
   block stacking compared with conventional predefined placement positions?
 - **RQ2:** Does considering the tower's stability during placement reduce the number of failed placement attempts?
@@ -64,7 +63,7 @@ Jenga-Robot/
   copied into this repo
 - Python 3 [dependencies](requirements.txt)
 
-## Environment setup (for someone cloning this repo fresh)
+## Environment setup (for cloning this repo fresh)
 
 ### 1. Install ROS 2 and Gazebo (Ubuntu 22.04)
 

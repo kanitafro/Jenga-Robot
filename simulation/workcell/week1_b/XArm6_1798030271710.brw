@@ -1,0 +1,374 @@
+{
+  "version": "2.1",
+  "timestamp": "2026-12-23T12:51:11.712Z",
+  "workspace": {
+    "robots": [
+      {
+        "model": {
+          "id": 41,
+          "name": "XArm6"
+        },
+        "basePosition": [
+          0,
+          0,
+          0
+        ],
+        "baseRotation": [
+          0,
+          0,
+          0
+        ],
+        "baseRotationMatrix": [
+          1,
+          0,
+          0,
+          0,
+          1,
+          0,
+          0,
+          0,
+          1
+        ],
+        "tool": null,
+        "postures": [],
+        "moves": [],
+        "tasks": [],
+        "currentPosture": -1,
+        "jointAngles": [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "velocity": 0.35,
+        "pickPlace": {
+          "pickObjIdx": {},
+          "pickObjInfoHist": {},
+          "pick_index": {},
+          "drop_index": {},
+          "pick_matrix": {},
+          "drop_matrix": {},
+          "pickPostureInd": {},
+          "dropPostureInd": {}
+        }
+      }
+    ],
+    "activeRobot": 0,
+    "camera": {
+      "position": {
+        "x": 0,
+        "y": 0,
+        "z": -3100
+      },
+      "rotation": {
+        "x": 0,
+        "y": -44.5,
+        "z": 13.5
+      },
+      "viewCenter": {
+        "x": 0,
+        "y": 0,
+        "z": 200
+      }
+    },
+    "objects": [
+      {
+        "id": 0,
+        "fileName": "table.stl",
+        "xRotationAngle": 0,
+        "yRotationAngle": 0,
+        "zRotationAngle": 0,
+        "translationVector": [
+          350,
+          0,
+          10
+        ],
+        "objColor": [
+          1,
+          1,
+          0.6196078431372549,
+          1
+        ],
+        "transformMatrix": [
+          1,
+          0,
+          0,
+          0,
+          0,
+          1,
+          0,
+          0,
+          0,
+          0,
+          1,
+          0,
+          0,
+          0,
+          0,
+          1
+        ],
+        "offset": []
+      },
+      {
+        "id": 1,
+        "fileName": "jenga_block.stl",
+        "xRotationAngle": 0,
+        "yRotationAngle": 0,
+        "zRotationAngle": 0,
+        "translationVector": [
+          496.57,
+          9.41,
+          25
+        ],
+        "objColor": [
+          0.8,
+          0.2,
+          0.1,
+          1
+        ],
+        "transformMatrix": [
+          1,
+          0,
+          0,
+          0,
+          0,
+          1,
+          0,
+          0,
+          0,
+          0,
+          1,
+          0,
+          0,
+          0,
+          0,
+          1
+        ],
+        "offset": [],
+        "animId": "amy02x5nx3psj",
+        "complexity": "high"
+      },
+      {
+        "id": 2,
+        "fileName": "jenga_block.stl",
+        "xRotationAngle": 0,
+        "yRotationAngle": 0,
+        "zRotationAngle": -1.0471975511965976,
+        "translationVector": [
+          487.9336792618693,
+          5.172606639322453,
+          125
+        ],
+        "objColor": [
+          0.035000058541063694,
+          0.34603788611188,
+          0.22275528929463917,
+          1
+        ],
+        "transformMatrix": [
+          0.5,
+          -0.8660253882408142,
+          0,
+          0,
+          0.8660253882408142,
+          0.5,
+          0,
+          0,
+          0,
+          0,
+          1,
+          0,
+          0,
+          0,
+          0,
+          1
+        ],
+        "offset": [],
+        "animId": "amy04hxqz76j6"
+      }
+    ],
+    "externalAxes": {
+      "linear": {},
+      "rotary": {}
+    },
+    "tools": [],
+    "sketches": [],
+    "objectFolders": [],
+    "lightLevel": 80,
+    "animation": {
+      "world": {
+        "gravity": 9.81,
+        "floor": true
+      },
+      "params": {
+        "o:amy02x5nx3psj": {
+          "mode": "dynamic",
+          "keys": [
+            {
+              "t": 0,
+              "pos": [
+                500,
+                50,
+                124.95
+              ],
+              "rot": [
+                0,
+                0,
+                0
+              ],
+              "mode": "keyframed",
+              "ease": "linear"
+            },
+            {
+              "t": 2,
+              "pos": [
+                500,
+                50,
+                124.95
+              ],
+              "rot": [
+                0,
+                0,
+                0
+              ],
+              "mode": "keyframed",
+              "ease": "linear"
+            }
+          ],
+          "repeat": 1,
+          "phys": {
+            "mass": 0.02,
+            "useGravity": true,
+            "gravityScale": 1,
+            "linearVelocity": [
+              0,
+              0,
+              0
+            ],
+            "angularVelocity": [
+              0,
+              0,
+              0
+            ],
+            "linearDamping": 0.05,
+            "angularDamping": 0.05,
+            "friction": 0.5,
+            "restitution": 0.1,
+            "collider": "hull",
+            "margin": 1,
+            "lockPos": [
+              false,
+              false,
+              false
+            ],
+            "lockRot": [
+              false,
+              false,
+              false
+            ]
+          }
+        },
+        "o:amy04hxqz76j6": {
+          "mode": "dynamic",
+          "keys": [
+            {
+              "t": 0,
+              "pos": [
+                51.10000000000002,
+                17,
+                9.9
+              ],
+              "rot": [
+                0,
+                0,
+                0
+              ],
+              "mode": "keyframed",
+              "ease": "linear"
+            },
+            {
+              "t": 2,
+              "pos": [
+                51.10000000000002,
+                17,
+                9.9
+              ],
+              "rot": [
+                0,
+                0,
+                0
+              ],
+              "mode": "keyframed",
+              "ease": "linear"
+            }
+          ],
+          "repeat": 1,
+          "phys": {
+            "mass": 0.2,
+            "useGravity": true,
+            "gravityScale": 1,
+            "linearVelocity": [
+              0,
+              0,
+              0
+            ],
+            "angularVelocity": [
+              0,
+              0,
+              0
+            ],
+            "linearDamping": 0.05,
+            "angularDamping": 0.05,
+            "friction": 0.5,
+            "restitution": 0.1,
+            "collider": "hull",
+            "margin": 1,
+            "lockPos": [
+              false,
+              false,
+              false
+            ],
+            "lockRot": [
+              false,
+              false,
+              false
+            ]
+          }
+        }
+      },
+      "clips": []
+    },
+    "surfaceCam": {
+      "values": {
+        "scam-tcp": "0.0",
+        "scam-tilt": "0.0",
+        "scam-mx": "0",
+        "scam-my": "0",
+        "scam-pattern": "uturn",
+        "scam-uturn": "10",
+        "scam-count": "10",
+        "scam-overlap": "0",
+        "scam-spacing": "",
+        "scam-ctrl": "",
+        "scam-spray-color": "#d62828",
+        "scam-spray-metal": false,
+        "scam-spray-area": "2000",
+        "scam-spray-dist": "150",
+        "scam-spray-profile": "solid",
+        "scam-spray-flow": "100",
+        "scam-spray-vfull": "100",
+        "scam-spray-hide": "2",
+        "scam-spray-coats": "1",
+        "scam-spray-turnoff": true,
+        "scam-gcode-on": "",
+        "scam-gcode-off": "",
+        "scam-dir": "u"
+      },
+      "surface": null,
+      "surfaces": null,
+      "trajectory": null
+    }
+  }
+}

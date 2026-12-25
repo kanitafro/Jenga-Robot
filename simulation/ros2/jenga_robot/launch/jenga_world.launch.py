@@ -7,8 +7,9 @@ from ament_index_python.packages import get_package_share_directory
 
 
 def generate_launch_description():
+    # Our local copy of the xarm launch (patched to use jenga_world.world)
     xarm_launch = os.path.join(
-        get_package_share_directory('xarm_gazebo'),
+        get_package_share_directory('jenga_robot'),
         'launch',
         'xarm6_beside_table_gazebo.launch.py',
     )
@@ -17,9 +18,7 @@ def generate_launch_description():
         'models', 'jenga_block', 'model.sdf',
     )
 
-    # Table top in xarm_gazebo demo world is at z ~= 1.015 m.
-    # Block resting center on table is z ~= 1.01995 m.
-    z_rest = 1.020
+    z_rest = 1.020  # resting block center on the table top (~1.01495 m + half-height)
     h = 0.0099
 
     def spawn(name, x, y, z, yaw=0.0):
@@ -36,7 +35,6 @@ def generate_launch_description():
         )
 
     spawns = [
-        # two bottom blocks touching side by side (along Y), one on top
         spawn('jenga_block_1', 0.25, -0.0085, z_rest),
         spawn('jenga_block_2', 0.25,  0.0085, z_rest),
         spawn('jenga_block_3', 0.25,  0.0,    z_rest + h + 0.001),

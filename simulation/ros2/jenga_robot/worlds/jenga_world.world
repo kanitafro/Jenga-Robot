@@ -1,8 +1,6 @@
 <?xml version="1.0" ?>
 <sdf version="1.6">
   <world name="jenga_world">
-    <gravity>0 0 -9.8</gravity>
-
     <include>
       <uri>model://sun</uri>
     </include>
@@ -10,19 +8,39 @@
       <uri>model://ground_plane</uri>
     </include>
 
-    <!-- ROS 2 state plugin: provides /gazebo/model_states and /gazebo/get_entity_state -->
+    <include>
+      <uri>model://table</uri>
+      <name>table</name>
+      <pose>0.0 -0.2086 0 0 0 0</pose>
+    </include>
+
+    <physics type="ode">
+      <max_step_size>0.001</max_step_size>
+      <real_time_factor>1</real_time_factor>
+      <real_time_update_rate>1000</real_time_update_rate>
+      <gravity>0 0 -9.81</gravity>
+      <ode>
+        <solver>
+          <type>quick</type>
+          <iters>150</iters>
+          <sor>1.3</sor>
+        </solver>
+        <constraints>
+          <cfm>0</cfm>
+          <erp>0.2</erp>
+          <contact_max_correcting_vel>0.1</contact_max_correcting_vel>
+        </constraints>
+      </ode>
+    </physics>
+
+    <!-- ROS 2 state plugin: exposes /gazebo/get_entity_state and /gazebo/model_states.
+         The factory plugin is NOT declared here: gazebo_ros/launch/gazebo.launch.py loads it
+         automatically on gzserver startup (that's where /spawn_entity and /delete_entity come from). -->
     <plugin name="gazebo_ros_state" filename="libgazebo_ros_state.so">
       <ros>
         <namespace>/gazebo</namespace>
       </ros>
       <update_rate>30.0</update_rate>
-    </plugin>
-
-    <!-- Factory plugin needed for spawn_entity.py -->
-    <plugin name="gazebo_ros_factory" filename="libgazebo_ros_factory.so">
-      <ros>
-        <namespace>/gazebo</namespace>
-      </ros>
     </plugin>
   </world>
 </sdf>

@@ -3,7 +3,7 @@ project(jenga_robot)
 
 find_package(ament_cmake REQUIRED)
 
-install(DIRECTORY launch models
+install(DIRECTORY launch models worlds
   DESTINATION share/${PROJECT_NAME}
 )
 
